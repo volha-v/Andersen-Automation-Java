@@ -27,8 +27,7 @@ public class SelectTest {
         button.click();
 
         Thread.sleep(1000);
-        WebElement buttonAQAPractice = driver.
-                findElement(By.xpath("//div[contains(@class, 'bg-yellow-400') and .//div[text()='AQA Practice']]\n"));
+        WebElement buttonAQAPractice = driver.findElement(By.xpath("//div[contains(@class, 'bg-yellow-400') and .//div[text()='AQA Practice']]\n"));
         Actions actions = new Actions(driver);
 
         actions.moveToElement(buttonAQAPractice).click().build().perform();
